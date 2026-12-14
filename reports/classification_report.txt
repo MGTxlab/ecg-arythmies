@@ -1,0 +1,41 @@
+Découpage : ds (DS1 trié par S+F décroissant ; ajout en validation si total <= 25% de DS1 et chaque classe <= 30%)
+Train : 101 106 108 112 115 116 118 119 122 203 208 209 215 220 223 230
+Val   : 109 114 124 201 205 207
+Test  : 100 103 105 111 113 117 121 123 200 202 210 212 213 214 219 221 222 228 231 232 233 234
+Modèle retenu : époque 14 (F1 macro val 0.3461)
+Poids de classe : N=0.28, S=10.00, V=3.02, F=10.00
+Test : 22 enregistrements, 49680 battements
+
+=== Rappel par classe (métrique principale) ===
+  N : rappel = 0.900   (44235 battements)
+  S : rappel = 0.213   (1837 battements)
+  V : rappel = 0.820   (3220 battements)
+  F : rappel = 0.175   (388 battements)
+
+=== Précision par classe ===
+  N : précision = 0.958
+  S : précision = 0.202
+  V : précision = 0.737
+  F : précision = 0.026
+
+F1 macro  : 0.4892
+Accuracy  : 0.8635   (à relativiser : classes très déséquilibrées)
+
+=== classification_report (sklearn) ===
+              precision    recall  f1-score   support
+
+           N     0.9576    0.8997    0.9278     44235
+           S     0.2024    0.2134    0.2077      1837
+           V     0.7367    0.8196    0.7759      3220
+           F     0.0261    0.1753    0.0455       388
+
+    accuracy                         0.8635     49680
+   macro avg     0.4807    0.5270    0.4892     49680
+weighted avg     0.9081    0.8635    0.8844     49680
+
+=== Matrice de confusion (lignes = réel, colonnes = prédit) ===
+            N       S       V       F
+  N     39798    1525     799    2113
+  S      1290     392     133      22
+  V       165      16    2639     400
+  F       305       4      11      68

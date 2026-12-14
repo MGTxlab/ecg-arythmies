@@ -1,0 +1,4 @@
+.venv/
+data/
+reports/best_model.pt
+reports/split.json
